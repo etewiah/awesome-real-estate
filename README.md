@@ -334,6 +334,7 @@
 
 - [Cost Segregation Benchmarks 2026](https://costsegsmart.com/research/benchmarks-2026/) - Open-data report on 260 cost segregation studies across 13 US property types. Reports median reclassification percentages, year-1 federal tax savings, and US provider pricing. CC-BY 4.0 licensed; CSV dataset available.
 - [MLS Photo Rules Dataset](https://github.com/October-ai-jpg/listing-photo-data) - Photo limits, required shots, branding bans, virtual-staging and AI-alteration labels, original-photo requirements and fines at 22 US MLSs, each row sourced to the MLS's own published rules with the date it was checked. CSV/JSON, CC BY 4.0.
+- [NYC Heat Complaints (2016-2026)](https://arimove.com/nyc-heat-complaints) - Ten-winter analysis of 2.4M NYC HPD heat and hot water complaints joined with PLUTO residential lots and NOAA Central Park weather, with a browser address lookup, MIT Python scripts, and CC BY 4.0 CSV/JSON tables with a codebook.
 
 ### Cost Estimation & Calculators
 
