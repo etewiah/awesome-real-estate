@@ -156,6 +156,7 @@
 - [Wise Agent](https://wiseagent.com/) - Provides a comprehensive suite of tools including contact management, transaction tracking, and marketing automation tailored for real estate agents.
 - [Top Producer](https://www.topproducer.com/) - A CRM solution that helps real estate professionals manage leads, contacts, and follow-ups, with integration capabilities for various lead sources.
 - [Lone Wolf](https://www.lwolf.com/) - A comprehensive real estate platform with CRM, transaction management, and accounting tools.
+- [WAFI Real Estate CRM](https://www.wafi.co.in/) - Real estate CRM for Indian developers, brokers, and channel partners, with lead tracking, WhatsApp workflows, site-visit tracking, and inventory management.
 
 ### Property Management Platforms
 
