@@ -333,6 +333,7 @@
 
 - [HomeAdvisor True Cost Guide](https://www.homeadvisor.com/cost/) - U.S.-focused home improvement and construction cost data.
 - [RSMeans](https://www.rsmeans.com/) - Industry-standard construction cost data and estimation tools (U.S. and Canada).
+- [SmartBizCalc](https://smartbizcalc.com/) - Free contractor pricing and construction cost calculators for small business owners: 150+ tools covering HVAC, roofing, flooring, painting, plumbing, landscaping, and exterior cost estimation. No sign-up required.
 
 ### APIs
 
