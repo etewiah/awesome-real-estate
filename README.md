@@ -536,6 +536,7 @@
 - [Pretto](https://www.pretto.fr/) - French mortgage brokerage fintech that shops rates across lenders for home buyers.
 - [LANDBAY](https://landbay.co.uk/) - UK buy-to-let mortgage lending platform funding residential rental property loans.
 - [exporo](https://exporo.de) - German real estate crowdinvesting platform letting investors fund property development projects.
+- [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) - Free calculator for UK limited companies to estimate cash released, total cost, and repayment on a property bridge before signing in.
 
 ### Development & Construction
 
