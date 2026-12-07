@@ -334,6 +334,7 @@
 
 - [Cost Segregation Benchmarks 2026](https://costsegsmart.com/research/benchmarks-2026/) - Open-data report on 260 cost segregation studies across 13 US property types. Reports median reclassification percentages, year-1 federal tax savings, and US provider pricing. CC-BY 4.0 licensed; CSV dataset available.
 - [MLS Photo Rules Dataset](https://github.com/October-ai-jpg/listing-photo-data) - Photo limits, required shots, branding bans, virtual-staging and AI-alteration labels, original-photo requirements and fines at 22 US MLSs, each row sourced to the MLS's own published rules with the date it was checked. CSV/JSON, CC BY 4.0.
+- [U.S. 50-State Home Closing Costs & Stamp Duty Dataset (2026)](https://github.com/WooodHead/us-50-states-home-closing-costs-2026-dataset) - Transfer tax, mortgage recording tax, mansion tax, title, settlement, and property tax escrow benchmarks for all 50 US states and DC (plus UK, Canada, Spain, and Netherlands stamp duty schedules) in CSV and JSON with a zero-dependency Python estimator and primary statutory sources. MIT licensed.
 
 ### Cost Estimation & Calculators
 
