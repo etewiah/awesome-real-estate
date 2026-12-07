@@ -460,7 +460,7 @@
 
 ## Europe
 
-- Countries covered so far: Germany, United Kingdom, Switzerland, France, Georgia, Spain, Norway, Sweden, Ireland, Poland.
+- Countries covered so far: Germany, United Kingdom, Switzerland, France, Georgia, Spain, Norway, Sweden, Ireland, Poland, Albania.
 
 ### Accelerators / Venture Funds
 
@@ -491,6 +491,7 @@
 - [housfy](https://housfy.com) - Spanish real estate platform combining local expertise with technology to sell homes faster.
 - [Housell](https://housell.com) - Spanish real estate technology company blending online tools with local agent networks for home sales.
 - [CoworkingView](https://coworkingview.com) - Independent search and comparison platform for coworking spaces and private offices across Europe and the UAE, publishing operator-listed prices and a CC BY 4.0 per-city price index.
+- [hyrja.al](https://hyrja.al/en/market-report) - Albanian property marketplace in 10 languages that publishes a free monthly CC BY 4.0 index of asking prices, rents and gross yields by city and apartment layout, with CSV downloads.
 
 ### Directories
 
