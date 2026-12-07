@@ -91,6 +91,7 @@
   - [Mortgage & Financing](#mortgage--financing-2)
   - [Property Management Platforms](#property-management-platforms-3)
   - [Development & Construction](#development--construction-4)
+  - [Open Data](#open-data)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -679,3 +680,7 @@
 ### Development & Construction
 
 - [Ambar](https://www.ambar.tech/) - Latin American construction-technology company (Construtech) simplifying homebuilding project management.
+
+### Open Data
+
+- [aptologia-py](https://github.com/elbroker/aptologia-py) - Python client returning pandas DataFrames from CC BY 4.0 asking-rent and sale-price studies for 22 countries, mostly Latin America.
