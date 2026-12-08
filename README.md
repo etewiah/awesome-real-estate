@@ -272,6 +272,7 @@
 ### GitHub Projects
 
 - [Redfin Scraper](https://github.com/Freshactors/freshactors-scrapers) - HTTP/JSON scraper for Redfin US real-estate listings and sold data (by city/ZIP), with Python/Node/cURL examples and a daily-monitored hosted Apify Actor.
+- [Lotline](https://github.com/nyaungnicholas-wq/lotline) - Open-source comps (CMA), property tax, investment and remodel cost tool for agents, using keyless FEMA flood, USGS, Census and county assessor records.
 
 ### Blogs
 
