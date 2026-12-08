@@ -519,6 +519,7 @@
 - [PermisAPI](https://permisapi.fr) - REST API for 311,000+ French building permits (Sitadel dataset, geocoded via BAN, webhooks, Python SDK).
 - [Zornade MCP](https://mcp.zornade.com) - Open-source MCP server for Italian cadastral parcel lookup, address geocoding, and administrative-area data through the Zornade API, with a free API key.
 - [Poland Property Transaction API](https://apify.com/kris_fili/poland-real-estate-transaction-prices) - Hosted API for Polish property transaction prices from the RCN register, with address-based lookup and public input/output documentation.
+- [GetMovely](https://getmovely.co.uk/mcp) - Free read-only MCP server for every home in England and Wales: HM Land Registry sold prices, tenure, energy certificate facts, price per square metre by district and downloadable district research tables, with no key or signup.
 
 ### Insurance
 
