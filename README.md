@@ -245,7 +245,7 @@
 - [Superhighway](https://superhighway.walls.sh) - Web search, news, scrape, and research API for AI agents. Useful for building real estate research agents that pull listings, scrape property pages, and gather neighborhood context. See the [real estate research agent guide](https://superhighway.walls.sh/guides/real-estate-agent).
 - [Yatmo](https://yatmo.com/real-estate-poi-api) - Neighbourhood data API for property listings in 25 countries: nearest schools, shops and public transport with real travel times by every mode, an indexable neighbourhood text, scores and isochrones, plus an embeddable map widget and an MCP server.
 - [DC Hub](https://dchub.cloud) - Data-center site-selection information via REST and MCP, with public market summaries, infrastructure data, and modeled power-availability scores.
-- [Invariant Earth](https://docs.invariant-ai.com) - Data infrastructure for the physical world: one REST API and MCP server over 500+ data sources and 1,000+ U.S. fields, including county parcel records (owner, acreage, zoning, value), FEMA flood, wetlands, power, hazards and building permits.
+- [Isotach](https://docs.isotach.ai) - Data about any US place from an address or coordinate: power and the grid, land, parcels and owners, flood and hazards, permits. Also an MCP server.
 
 ### Lead Page Builders
 
