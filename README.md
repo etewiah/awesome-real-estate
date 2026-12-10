@@ -255,6 +255,7 @@
 
 - [Listerswebs](https://listerswebs.com) - All-inclusive, fully custom website suite built specifically for marketing to home sellers.
 - [Easy Agent PRO](https://www.easyagentpro.com/) - Provides customizable real estate websites with integrated CRM and lead generation tools.
+- [Launch Automation Real Estate Websites](https://launchautomation.ai/websites/real-estate) - Builds agent sites from five live templates, with a working preview before payment and hosting and updates included.
 
 ### Marketing
 
