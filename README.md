@@ -341,6 +341,7 @@
 - [RentVsBuyMath](https://rentvsbuymath.com) - Free U.S. rent-vs-buy calculator that models opportunity cost on both sides under 2026 tax rules, plus a monthly tipping-rent table for the 97 largest metros; MIT-licensed engine with an automated test suite.
 - [RSMeans](https://www.rsmeans.com/) - Industry-standard construction cost data and estimation tools (U.S. and Canada).
 - [RentScope](https://lowlune.github.io/rentscope/) - Free browser calculators for rental-property cash flow, cap rate, DSCR, IRR, and US-specific 1031 exchange and depreciation scenarios, with an open-source MIT calculation engine and test suites.
+- [California Transfer Tax and Cap Rate Calculator](https://quizcram.com/tools/california-transfer-tax-calculator) - Free calculator for California's county documentary transfer tax ($1.10 per $1,000), an optional charter-city rate and cap rate, with worked examples and Revenue and Taxation Code sources; no sign-up.
 
 ### APIs
 
