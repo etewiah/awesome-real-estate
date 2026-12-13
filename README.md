@@ -231,6 +231,7 @@
 ### AI & Virtual Assistants
 
 - [AnveVoice](https://anvevoice.app) - AI voice agent for real estate websites that qualifies leads, schedules property showings, answers listing questions, and talks to visitors in 50+ languages.
+- [Ledgorithm](https://ledgorithm.com) - AI bookkeeping agent for landlords and small businesses that categorizes and reconciles rental income, expenses and bank transactions into a double-entry ledger, with a remote MCP server for Claude, ChatGPT and Grok. Plans from $15/mo with a 14-day free trial.
 
 ### Inspection & Reporting
 
