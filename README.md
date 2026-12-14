@@ -609,6 +609,7 @@
 - [ReceiptClaimer](https://receiptclaimer.com.au) - AI-powered tax deduction tracking and audit reconciliation platform for Australian landlords and property investors. Automate expense tracking with OCR and maximize tax returns.
 - [Archistar.ai](https://www.archistar.ai/) - AI-powered site-feasibility, zoning, and design platform for property developers and architects.
 - [Asset Reports](https://www.assetreports.com.au/) - Quantity-surveying firm providing tax-depreciation and property-valuation reports for Australian investors.
+- [AU Real Estate & Strata AI Governance Benchmark](https://theaiconsultancy.com.au/real-estate-strata-ai-privacy-benchmark-australia/) - Free browser-side Australian real estate, property management, and strata AI privacy and trust-accounting risk checker backed by a 66-organisation empirical study (Privacy Act 1988 APP 1.7-1.9 tenant screening disclosure, state statutory trust controls, and Zenodo DOI dataset).
 
 ### Visualization Tools
 
