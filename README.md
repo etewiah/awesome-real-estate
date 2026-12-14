@@ -625,6 +625,10 @@
 - [Canibuild](https://canibuild.com/en-us/) - 3D site-planning tool letting builders check what can be built on a block before selling a design.
 - [FBR](https://www.fbr.com.au/) - Developer of construction robots, including a bricklaying robot, for home building.
 
+### Cost Estimation & Calculators
+
+- [QLD RTA Form 14a Checklist & Brisbane Bond Cleaning Study](https://github.com/jeremy665/qld-rta-form14a-checklist) - Zero-dependency MIT Node library, CLI, and CC-BY-4.0 dataset auditing 72 Greater Brisbane end-of-lease cleaners for upfront pricing, GST clarity, and Queensland RTA Form 14a exit inspection standards.
+
 ### Property Management Platforms
 
 - [Reapit](https://www.reapit.com/) - End-to-end business software for estate and letting agencies in the UK, Australia, and Denmark.
