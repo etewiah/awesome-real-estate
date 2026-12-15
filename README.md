@@ -231,6 +231,7 @@
 ### AI & Virtual Assistants
 
 - [AnveVoice](https://anvevoice.app) - AI voice agent for real estate websites that qualifies leads, schedules property showings, answers listing questions, and talks to visitors in 50+ languages.
+- [wa2agent](https://wa2agent.link) - Hosted, read-only WhatsApp MCP server that lets Instinct and Muse pick out viewing times and promised callbacks from the buyer and seller chats you choose.
 
 ### Inspection & Reporting
 
