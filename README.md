@@ -196,6 +196,7 @@
 - [Pedra](https://pedra.ai) - AI virtual staging, photo enhancement, renovation renders, and property videos for real-estate listings.
 - [Ritn3D](https://www.ritn3d.com/) - AI floor plan to 3D model converter. Upload a PDF, JPG, or PNG floor plan and get a walkable 3D interior model in under 2 minutes. Free tier, native iOS and Android apps, web app, and share-via-browser-link with no install for the recipient.
 - [voxelyo](https://voxelyo.com) - AI photo enhancement subscription for Airbnb, Vrbo, and real estate listing photos, with denoising, sharpening, upscaling, and color correction on a flat unlimited plan.
+- [Klarviz](https://klarviz.app/) - AI before-and-after renovation visualizer: upload a photo of any room or exterior, choose a style, and get a photorealistic rendering of the renovation concept in seconds.
 - [Immoviewer](https://www.immoviewer.com/) - 3D virtual tour and floor-plan platform for real estate agents and their clients.
 
 ### Foundational Geospatial & Urban Data
