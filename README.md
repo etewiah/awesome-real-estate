@@ -110,6 +110,7 @@
 - [real-estate-calculations](https://github.com/biegehydra/real-estate-calculations) - TypeScript functions for evaluating rental investment performance.
 - [real-estate-roi-calculator](https://github.com/Alirazahaider/real-estate-roi-calculator) - TypeScript utility for computing rental investment metrics.
 - [rental-deal-calculator](https://github.com/onyxaholguin-cyber/rental-deal-calculator) - Dependency-free JavaScript module and browser tool for rental cash flow, NOI, cap rate, cash-on-cash, DSCR and the 1% rule.
+- [hostel-calculators](https://github.com/houstel-pk/hostel-calculators) - Dependency-free JavaScript module and browser tools for shared housing: prorated rent, fair electricity bill splits by days or sub-meter units, deposit refunds and occupancy, with a PHP/Laravel port.
 - [Individual-Rental-Portfolio-Analytics](https://github.com/YSayaovong/Individual-Rental-Portfolio-Analytics) - A Power BI and PostgreSQL dashboard for long-term rental property financial analysis.
 - [Investment Portfolio Optimization](https://github.com/MarionJelimo/real-estate-investment-portfolio-optimization-using-time-series) - A project for time series forecasting of property values.
 - [Real Estate Price Prediction Project](https://github.com/shanuhalli/Project-Real-Estate-Price-Prediction) - An end-to-end data science project for real estate price prediction.
@@ -552,7 +553,7 @@
 
 ## Asia
 
-- Countries covered so far: Japan, South Korea, Thailand, India, Singapore, Vietnam, Israel, Hong Kong, United Arab Emirates.
+- Countries covered so far: Japan, South Korea, Thailand, India, Pakistan, Singapore, Vietnam, Israel, Hong Kong, United Arab Emirates.
 
 ### Marketplaces
 
@@ -567,6 +568,7 @@
 - [PropStory](https://propstory.com/) - Indian real estate content platform reviewing and curating property listings for buyers.
 - [makaan.com](https://www.makaan.com/) - Indian property portal connecting buyers with owners, agents, and builders.
 - [Engawa](https://engawahomes.com) - English-language property portal for foreign buyers in Japan, aggregating akiya, kominka, condo, land, and new-build listings on a map with hazard and transit data.
+- [Houstel.pk](https://houstel.pk/) - Hostel finder for students and working people in Pakistan, listing verified hostels with room photos and monthly rents across 12 cities.
 
 ### Analytics Platforms
 
