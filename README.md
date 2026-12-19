@@ -329,6 +329,7 @@
 
 - [BC Property Check](https://bcpropertycheck.ca/) - Free parcel intelligence for British Columbia, Canada - zoning, density (Bill 44 SSMUH), riparian setbacks, ALR, BC Hydro corridors, all from open government data.
 - [Canadian Rental Address Research](https://github.com/Fink692/canadian-rental-data-sources) - Open, source-dated directory of official Canadian property, permit, tenancy, hazard, transit, and neighbourhood resources for pre-lease address research.
+- [Sunshine File](https://sunshinefile.com/data) - Free CC BY 4.0 datasets for Tampa Bay, Florida (Hillsborough and Pinellas County): ZIP/neighbourhood profiles with sale medians and corporate-ownership share, sales and permits by year since 2000, NFIP flood-insurance claims by ZIP, evacuation and flood-zone parcel counts, rebuilt nightly from public records.
 
 ### Authoritative Research & Publications
 
