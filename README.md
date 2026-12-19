@@ -597,7 +597,7 @@
 
 ## Oceania
 
-- Countries covered so far: Australia.
+- Countries covered so far: Australia, New Zealand.
 
 ### Marketplaces
 
@@ -609,6 +609,7 @@
 - [ReceiptClaimer](https://receiptclaimer.com.au) - AI-powered tax deduction tracking and audit reconciliation platform for Australian landlords and property investors. Automate expense tracking with OCR and maximize tax returns.
 - [Archistar.ai](https://www.archistar.ai/) - AI-powered site-feasibility, zoning, and design platform for property developers and architects.
 - [Asset Reports](https://www.assetreports.com.au/) - Quantity-surveying firm providing tax-depreciation and property-valuation reports for Australian investors.
+- [PropBrief](https://propbrief.nz/) - Free New Zealand address lookup that shows the official LINZ parcel with Christchurch flood and planning overlays, and states the source and coverage limits of each layer.
 
 ### Visualization Tools
 
