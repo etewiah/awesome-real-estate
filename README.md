@@ -235,6 +235,7 @@
 ### Inspection & Reporting
 
 - [FieldScribe](https://fieldscribe.report) - Turn site photos and messy voice notes into professional, liability-proof inspection reports in seconds using AI.
+- [État des lieux PDF](https://etat-des-lieux-pdf.fr/) - French online tool to produce move-in and move-out property condition reports (unfurnished or furnished rentals), with room-by-room photos, meter readings, keys, on-screen signature and PDF/Word export.
 
 ### APIs
 
