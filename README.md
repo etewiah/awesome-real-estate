@@ -352,6 +352,7 @@
 - [RealEstateAPI.com](https://www.realestateapi.com/) - API designed for PropTech solutions with unlimited property data and integrated machine-learning capabilities.
 - [UrbanKit Studio Parcel API](https://urbankitstudio.com/developers) - Address→owner/APN/mailing enrichment plus a verified ArcGIS REST endpoint directory for 155 US counties (free tier, $19/mo developer API, MCP server + npm SDK).
 - [Zip-Codes API](https://www.zip-codes.com/api/) - U.S. ZIP and Canadian postal code data with demographics, Census boundaries, school districts, radius search, and address validation.
+- [Cellect Data API](https://www.cellect.ai/data/api) - Municipal property tax rates, rents, multifamily permits, HUD Fair Market Rents, and zoning limits from US public records, by REST or MCP. No key, CC BY 4.0; zoning coverage varies by state.
 
 ### Compliance & Permit Tools
 
