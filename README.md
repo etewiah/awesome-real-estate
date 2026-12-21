@@ -352,6 +352,7 @@
 - [RealEstateAPI.com](https://www.realestateapi.com/) - API designed for PropTech solutions with unlimited property data and integrated machine-learning capabilities.
 - [UrbanKit Studio Parcel API](https://urbankitstudio.com/developers) - Address→owner/APN/mailing enrichment plus a verified ArcGIS REST endpoint directory for 155 US counties (free tier, $19/mo developer API, MCP server + npm SDK).
 - [Zip-Codes API](https://www.zip-codes.com/api/) - U.S. ZIP and Canadian postal code data with demographics, Census boundaries, school districts, radius search, and address validation.
+- [ZilloData](https://zillodata.com) - Zillow property data as JSON by street address, Zillow URL or zpid: price, Zestimate, rent Zestimate, photos, schools, and tax and price history, plus map-area listing search and 500-address batch jobs. REST API and hosted MCP server, 100 free credits.
 
 ### Compliance & Permit Tools
 
