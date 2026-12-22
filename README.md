@@ -171,6 +171,7 @@
 - [RealPage](https://www.realpage.com/) - Software and data-analytics platform real estate operators use to manage leasing, operations, and performance across portfolios.
 - [MRI Software](https://www.mrisoftware.com/) - Property-management and investment platform serving commercial and residential real estate operators worldwide.
 - [Aareon](https://www.aareon.com/) - ERP and digital-services platform for European housing and property-management companies.
+- [NestPlot](https://nestplot.com) - Operator software for property management, self-storage, parking and RV/boat — tenants pay you directly through your own Stripe (0% platform fee).
 
 ### Investment & Transaction Management
 
