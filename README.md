@@ -235,6 +235,7 @@
 ### Inspection & Reporting
 
 - [FieldScribe](https://fieldscribe.report) - Turn site photos and messy voice notes into professional, liability-proof inspection reports in seconds using AI.
+- [DepositPacket: Move-Out Proof](https://taoapex.com/en/products/depositpacket-ca/) - Helps renters turn move-out photos, receipts, and dates into a timestamped security-deposit evidence packet.
 
 ### APIs
 
