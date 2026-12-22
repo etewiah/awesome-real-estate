@@ -150,6 +150,7 @@
 ### CRMs
 
 - [Follow Up Boss](https://www.followupboss.com/) - A CRM for real estate teams to streamline lead management and follow-up processes.
+- [CRM for Agents](https://crmforagents.ai) - Modern CRM built for real estate and insurance agents to manage leads, pipelines, and automated client follow-ups.
 - [Realvolve](https://www.realvolve.com/) - A CRM combining workflow automation, contact management, and transaction management for real estate agents.
 - [Zoho CRM for Real Estate](https://www.zoho.com/crm/verticals/real-estate/) - A customizable CRM solution tailored for real estate professionals, offering automation and client management features.
 - [LionDesk](https://crm.liondesk.com/) - A CRM platform designed for real estate professionals, offering features like automated follow-ups, email and text marketing, and transaction management.
