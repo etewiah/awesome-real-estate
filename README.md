@@ -364,6 +364,7 @@
 - [AddressIntel](https://addressintel.co/permits) - Free building-permit tracker with address-level search for SF Peninsula and South Bay cities, updated daily from municipal sources.
 - [Van Permit Audit](https://www.vanpermitaudit.ca/) - AI compliance checker for Vancouver, Canada building permits — validates permit PDFs against City of Vancouver bylaws and returns a structured pass/fail report.
 - [Lamuko Rent Laws](https://rent.lamuko.com/security-deposit-laws/) - US security-deposit reference data covering state rules, with official-source links, field-level verification status, downloadable JSON, and a return-deadline calculator.
+- [ParcelPermit](https://parcelpermit.com/docs) - Free read-only lookup API and hosted MCP server for public US municipal building permits, contractor filing histories, and zoning summaries across 20 major US metros.
 
 ### Insurance
 
