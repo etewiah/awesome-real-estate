@@ -313,6 +313,7 @@
 ### Directories
 
 - [Lender Questionnaire](https://lenderquestionnaire.com) - Free directory of 14,181 registered community associations in Hawaii, Nevada, Texas, and Virginia, naming the management company of record who answers a lender questionnaire or estoppel request, for the 9,824 whose register gives one. Built from each state's own public register, with the source and the date it was read on every page, and downloadable as CSV. No signup.
+- [Real Estate License Lookup by State](https://realtorsmatch.com/real-estate-license-lookup) - Free index of the official real estate license search for all 50 U.S. states and DC, naming the regulator and the first search step for each, with a review date per row in a CSV download.
 
 ### Analytics Platforms
 
