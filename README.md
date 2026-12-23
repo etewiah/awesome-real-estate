@@ -111,6 +111,8 @@
 - [real-estate-roi-calculator](https://github.com/Alirazahaider/real-estate-roi-calculator) - TypeScript utility for computing rental investment metrics.
 - [rental-deal-calculator](https://github.com/onyxaholguin-cyber/rental-deal-calculator) - Dependency-free JavaScript module and browser tool for rental cash flow, NOI, cap rate, cash-on-cash, DSCR and the 1% rule.
 - [cre-cam-reconciler-cli](https://github.com/hanzili/cre-cam-reconciler-cli) - Zero-dependency Node.js CLI and library for commercial real estate CAM reconciliation (95% occupancy gross-up on variable expenses, controllable caps, base-year stops), prorated rent, and NNN vs Gross NPV comparisons.
+- [FactLot](https://github.com/factlot/factlot) - Open-source MCP server and SDKs giving AI agents deterministic commercial real estate calculators (NER, CAM, ASC 842, debt sizing, IRR) with audit trails, plus cited US parcel and owner facts.
+- [proof-engine](https://github.com/MarianMortgage/proof-engine) - Open-source Monte Carlo model for pricing down-only (rate-only-goes-down) mortgage designs against a standard fixed-rate loan.
 - [Individual-Rental-Portfolio-Analytics](https://github.com/YSayaovong/Individual-Rental-Portfolio-Analytics) - A Power BI and PostgreSQL dashboard for long-term rental property financial analysis.
 - [Investment Portfolio Optimization](https://github.com/MarionJelimo/real-estate-investment-portfolio-optimization-using-time-series) - A project for time series forecasting of property values.
 - [Real Estate Price Prediction Project](https://github.com/shanuhalli/Project-Real-Estate-Price-Prediction) - An end-to-end data science project for real estate price prediction.
@@ -323,6 +325,7 @@
 - [Lightbox](https://www.lightboxre.com/) - Real estate data and workflow platform covering U.S. property records, zoning, and risk information for brokers, lenders, and investors.
 - [Bowery](https://www.boweryvaluation.com/) - Technology-driven commercial appraisal platform that speeds up valuations with data and workflow automation.
 - [mpac](https://www.mpac.ca/) - Ontario's official property-assessment authority, providing municipal property valuations and assessment data.
+- [Data Center Fact Check](https://datacenterfactcheck.org/) - Public tracker of 1,320+ U.S. data center development projects, each fact cited to its original record (county filings, utility dockets, permits), with county property tax history and a tax-break-per-job calculator.
 
 ### Educational Resources
 
@@ -339,6 +342,7 @@
 
 - [Cost Segregation Benchmarks 2026](https://costsegsmart.com/research/benchmarks-2026/) - Open-data report on 260 cost segregation studies across 13 US property types. Reports median reclassification percentages, year-1 federal tax savings, and US provider pricing. CC-BY 4.0 licensed; CSV dataset available.
 - [MLS Photo Rules Dataset](https://github.com/October-ai-jpg/listing-photo-data) - Photo limits, required shots, branding bans, virtual-staging and AI-alteration labels, original-photo requirements and fines at 22 US MLSs, each row sourced to the MLS's own published rules with the date it was checked. CSV/JSON, CC BY 4.0.
+- [Cost Segregation and Opportunity Zone Reference](https://github.com/CostSeg-Solutions/cost-segregation-reference) - Open, cited reference to the federal cost segregation rules and how they meet the Opportunity Zone rules, with tables as JSON. CC BY 4.0.
 
 ### Cost Estimation & Calculators
 
@@ -358,6 +362,7 @@
 - [UrbanKit Studio Parcel API](https://urbankitstudio.com/developers) - Address→owner/APN/mailing enrichment plus a verified ArcGIS REST endpoint directory for 155 US counties (free tier, $19/mo developer API, MCP server + npm SDK).
 - [Zip-Codes API](https://www.zip-codes.com/api/) - U.S. ZIP and Canadian postal code data with demographics, Census boundaries, school districts, radius search, and address validation.
 - [Cellect Data API](https://www.cellect.ai/data/api) - Municipal property tax rates, rents, multifamily permits, HUD Fair Market Rents, and zoning limits from US public records, by REST or MCP. No key, CC BY 4.0; zoning coverage varies by state.
+- [Fonciq](https://fonciq.ca) - Québec Land Registry (Registre foncier) data for real-estate professionals via API or remote MCP. Independent, not government-affiliated.
 
 ### Compliance & Permit Tools
 
@@ -499,6 +504,7 @@
 - [Housell](https://housell.com) - Spanish real estate technology company blending online tools with local agent networks for home sales.
 - [CoworkingView](https://coworkingview.com) - Independent search and comparison platform for coworking spaces and private offices across Europe and the UAE, publishing operator-listed prices and a CC BY 4.0 per-city price index.
 - [hyrja.al](https://hyrja.al/en/market-report) - Albanian property marketplace in 10 languages that publishes a free monthly CC BY 4.0 index of asking prices, rents and gross yields by city and apartment layout, with CSV downloads.
+- [Homedex](https://homedex.uk/) - Free, open index of UK homes for sale and to let from estate agents' websites, starting with Kent, with HM Land Registry sold prices, town market figures and a free, rate-limited MCP server for AI assistants.
 
 ### Directories
 
@@ -529,6 +535,7 @@
 - [ParcelGPS](https://www.parcelgps.com/developers) - REST API and MCP server for official cadastral parcels of 28 European countries and part of Scotland, by cadastral reference, point or address, returning location, area, land use and GeoJSON outline, with a free tier.
 - [Poland Property Transaction API](https://apify.com/kris_fili/poland-real-estate-transaction-prices) - Hosted API for Polish property transaction prices from the RCN register, with address-based lookup and public input/output documentation.
 - [GetMovely](https://getmovely.co.uk/mcp) - Free read-only MCP server for every home in England and Wales: HM Land Registry sold prices, tenure, energy certificate facts, price per square metre by district and downloadable district research tables, with no key or signup.
+- [Pluia](https://pluia.fr/ia) - REST API and remote MCP server returning the zone and key rules of the French local urbanism plan (PLU) for a parcel, each value cited with the page of the official regulation PDF.
 
 ### Insurance
 
@@ -597,6 +604,7 @@
 - [AptToSell Korea Housing Subscription Data](https://apttosell.com/housing-subscription-data/) - CC BY 4.0 South Korea housing-subscription reference data covering the private-housing 84-point score structure and regional deposit requirements, with downloadable CSV/JSON, documented methodology, DOI-backed archives, and dated snapshots.
 - [Resimanor Korea Stress DSR Housing Finance Data](https://resimanor.com/housing-finance-dsr-data/) - CC BY 4.0 South Korea housing-finance reference data showing stress-DSR mortgage-limit scenarios by annual income and existing credit debt, with downloadable CSV/JSON, documented assumptions, DOI-backed archives, and dated snapshots.
 - [Dubai Net Rental Yields](https://github.com/taza-ae/dubai-net-rental-yields) - CC BY 4.0 tables of gross and net rental yield for Dubai apartments by area and for the city, net of the owners' association service charge, computed from Dubai Land Department sales, Ejari rent contracts and the service-charge register, with method and data dictionary.
+- [Ho Chi Minh City Rent Index](https://eno.vn/hcmc-rent-index) - CC BY 4.0 median, 25th and 75th percentile monthly asking rents in Vietnamese đồng for apartments (studios, 1, 2 and 3+ bedrooms), houses and rooms in each Ho Chi Minh City district, computed daily by eno.vn from its live rental listings. Cells with fewer than 10 listings are not published. Downloadable CSV, with weekly snapshots on Hugging Face; asking prices, not signed leases.
 
 ### Construction & Building Technology
 
