@@ -538,6 +538,7 @@
 - [Drooms](https://drooms.com) - European data-room provider for secure due-diligence document management in real estate transactions.
 - [VivaMap](https://vivamap.ch/) - Swiss neighborhood and commune quality-of-life scores derived from public environmental, transport, amenity, and tax data, with published methodology and CC BY-SA canton-level CSV aggregates.
 - [Balio](https://balio.ch/) - Swiss building and zoning law of 2,057 municipalities as structured rules cited to the official enactment, combined with cadastral, terrain, and 3D building data to compute the development potential, feasibility, and land value of a parcel.
+- [ImMarket](https://immarket.fr) - Real estate software for property traders and investors in France.
 
 ### Cost Estimation & Calculators
 
