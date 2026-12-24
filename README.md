@@ -215,6 +215,7 @@
 - [Trimble](https://www.trimble.com/) - Positioning, modeling, and data-analytics technology used across construction, surveying, and land development.
 - [Leica Geosystems](https://leica-geosystems.com/) - Surveying and geospatial measurement technology used for construction, mapping, and land development.
 - [Airworks.AI](https://airworks.io/) - Converts aerial and drone imagery into survey-grade planimetric and topographic basemaps.
+- [imowiki](https://imowiki.com/en/) - Free maps of official rents by neighbourhood for 178 cities in 17 countries, with sources named on each page.
 
 ### Authoritative Research & Publications
 
