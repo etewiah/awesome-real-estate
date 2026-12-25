@@ -557,6 +557,7 @@
 - [Poland Property Transaction API](https://apify.com/kris_fili/poland-real-estate-transaction-prices) - Hosted API for Polish property transaction prices from the RCN register, with address-based lookup and public input/output documentation.
 - [GetMovely](https://getmovely.co.uk/mcp) - Free read-only MCP server for every home in England and Wales: HM Land Registry sold prices, tenure, energy certificate facts, price per square metre by district and downloadable district research tables, with no key or signup.
 - [Pluia](https://pluia.fr/ia) - REST API and remote MCP server returning the zone and key rules of the French local urbanism plan (PLU) for a parcel, each value cited with the page of the official regulation PDF.
+- [Baywick](https://www.baywick.co.uk/developers/mcp/) - Free read-only MCP server for England and Wales that compares recorded sales against a budget across postcode districts, shows how often homes resold below their previous price, and explains the evidence behind an estimate, with no key or signup.
 
 ### Compliance & Permit Tools
 
