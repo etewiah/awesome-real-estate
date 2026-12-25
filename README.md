@@ -362,6 +362,7 @@
 - [RentVsBuyMath](https://rentvsbuymath.com) - Free U.S. rent-vs-buy calculator that models opportunity cost on both sides under 2026 tax rules, plus a monthly tipping-rent table for the 97 largest metros; MIT-licensed engine with an automated test suite.
 - [RSMeans](https://www.rsmeans.com/) - Industry-standard construction cost data and estimation tools (U.S. and Canada).
 - [RentScope](https://lowlune.github.io/rentscope/) - Free browser calculators for rental-property cash flow, cap rate, DSCR, IRR, and US-specific 1031 exchange and depreciation scenarios, with an open-source MIT calculation engine and test suites.
+- [Landlord Rent & Deposit Calculators](https://calc.lxp4.dpdns.org/) - Free calculators for small U.S. landlords: prorated rent on actual-day, 30-day and 365-day bases, late fees with grace periods, and security deposit return deadlines for 15 states with statute links; open-source MIT engine, automated tests and a cited JSON dataset at [github.com/evanchen95/landlord-rent-deposit-calculators](https://github.com/evanchen95/landlord-rent-deposit-calculators).
 
 ### APIs
 
