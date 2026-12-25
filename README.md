@@ -634,6 +634,7 @@
 - [Dubai Net Rental Yields](https://github.com/taza-ae/dubai-net-rental-yields) - CC BY 4.0 tables of gross and net rental yield for Dubai apartments by area and for the city, net of the owners' association service charge, computed from Dubai Land Department sales, Ejari rent contracts and the service-charge register, with method and data dictionary.
 - [Ho Chi Minh City Rent Index](https://eno.vn/hcmc-rent-index) - CC BY 4.0 median, 25th and 75th percentile monthly asking rents in Vietnamese đồng for apartments (studios, 1, 2 and 3+ bedrooms), houses and rooms in each Ho Chi Minh City district, computed daily by eno.vn from its live rental listings. Cells with fewer than 10 listings are not published. Downloadable CSV, with weekly snapshots on Hugging Face; asking prices, not signed leases.
 - [BaanMe Open Data](https://baanme.com/en/data/open) - CC BY 4.0 CSV/GeoJSON aggregates of Thai condo asking prices by province and rents by BTS/MRT station, with source, date and methodology.
+- [HDB Same-Block Resale Prices](https://github.com/xk1234/hdb-same-block-prices) - CC BY 4.0 CSV of 4-room HDB resale price changes in 2,437 Singapore blocks, comparing each block's median price per square metre in the second half of 2026 with the same block in 2025, with the underlying sales, build script and tests.
 
 ### Construction & Building Technology
 
