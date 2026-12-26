@@ -257,6 +257,7 @@
 - [DC Hub](https://dchub.cloud) - Data-center site-selection information via REST and MCP, with public market summaries, infrastructure data, and modeled power-availability scores.
 - [Tapline](https://tapline.sh) - Zillow listings and Airbnb listings, prices and reviews as structured JSON over REST, plus a remote MCP server.
 - [Isotach](https://docs.isotach.ai) - Data about any US place from an address or coordinate: power and the grid, land, parcels and owners, flood and hazards, permits. Also an MCP server.
+- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/real-estate?utm_source=awesome-real-estate&utm_medium=integration) - Search property listings for sale or rent in Canada and the Netherlands through one API or MCP server.
 
 ### Lead Page Builders
 
