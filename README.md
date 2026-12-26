@@ -76,6 +76,7 @@
   - [Interior Design & Renovation](#interior-design--renovation)
   - [Authoritative Research & Publications](#authoritative-research--publications-2)
   - [Construction & Building Technology](#construction--building-technology)
+  - [GitHub Projects](#github-projects-3)
 - [Oceania](#oceania)
   - [Marketplaces](#marketplaces-3)
   - [Analytics Platforms](#analytics-platforms-4)
@@ -642,6 +643,10 @@
 - [Constru](http://www.constru.ai) - AI and computer-vision platform for inspecting and analyzing construction-site progress and quality.
 - [Airobotics](http://www.airoboticsdrones.com) - Autonomous industrial drone platform for automated aerial data collection on construction and industrial sites.
 - [Vayyar](https://vayyar.com/) - 4D radar imaging sensors used in smart-home and building-automation applications.
+
+### GitHub Projects
+
+- [Japan Condo Skill](https://github.com/capmasa/japan-condo-skill) - Open-source agent skill and dependency-free Python calculator that finds what a used-condo listing in Japan leaves out, compares its repair reserve with the land ministry's guideline ranges, and drafts the questions to send to the estate agent in Japanese.
 
 ## Oceania
 
