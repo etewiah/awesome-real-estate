@@ -362,6 +362,7 @@
 - [RentVsBuyMath](https://rentvsbuymath.com) - Free U.S. rent-vs-buy calculator that models opportunity cost on both sides under 2026 tax rules, plus a monthly tipping-rent table for the 97 largest metros; MIT-licensed engine with an automated test suite.
 - [RSMeans](https://www.rsmeans.com/) - Industry-standard construction cost data and estimation tools (U.S. and Canada).
 - [RentScope](https://lowlune.github.io/rentscope/) - Free browser calculators for rental-property cash flow, cap rate, DSCR, IRR, and US-specific 1031 exchange and depreciation scenarios, with an open-source MIT calculation engine and test suites.
+- [TaxPacket](https://taxpacket.neuramance.com) - Self-service US property tax appeal uniform-and-equal comp checker querying live public Cook County IL and NYC assessor rolls plus CSV comps for Texas and all US counties (free instant over-assessment check; $69 flat DIY evidence packet).
 
 ### APIs
 
@@ -387,6 +388,7 @@
 - [ParcelPermit](https://parcelpermit.com/docs) - Free read-only lookup API and hosted MCP server for public US municipal building permits, contractor filing histories, and zoning summaries across 20 major US metros.
 - [Can I Text This Client Now?](https://www.advai.cloud/texting-hours-checker) - Checks the federal and state hours an agent may send a marketing text in any US state, with the statute cited and open data on GitHub.
 - [HOA Sprout](https://hoasprout.com/hoa-compliance-checker) - Free zero-signup 2026 Florida HB 1021/1203 and Texas Property Code §207.006 HOA/condo website compliance checker with statutory folder checklists, 3-year TCO calculator, and printable Board Packet PDF.
+- [BuildoutPulse](https://buildoutpulse.neuramance.com) - Live US municipal $50k+ commercial building permit (Austin, Chicago, NYC DOB NOW) and pending liquor license (TX TABC, NY SLA) tracker joined with Texas Comptroller monthly alcohol gross-receipts disclosures (free live preview; paid plans).
 
 ### Insurance
 
