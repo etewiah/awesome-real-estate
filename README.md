@@ -378,6 +378,7 @@
 - [TerraScoutX API](https://terrascoutx.com/developers/) - Free US property records by address from county appraisal and assessor data: parcel, owner, value history, tax, FEMA flood zone and nearby schools.
 - [BatchData](https://batchdata.io/) - U.S. property data API for property search and details, owner skip tracing, and phone and address verification, with open-source integrations and a hosted MCP server for AI agents.
 - [HousingFeed](https://housingfeed.com/rental-listings-api) - US rental listings collected from property managers' own websites and verified weekly, with photos and a source link on each record, licensed for display in your own product.
+- [DataPorium API](https://dataporium.tech/api-docs) - US homes for sale, for rent, pending and sold, with true days on market that count earlier listings of the same home, plus property tax, mortgage denial rates, flood insurance claims and building permits for the area around them. REST and MCP, paid key.
 
 ### Compliance & Permit Tools
 
