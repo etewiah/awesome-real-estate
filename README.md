@@ -365,7 +365,7 @@
 
 ### APIs
 
-- [Zillapi](https://zillapi.com) - Real-time Zillow property data API: Zestimates, rent estimates, tax records, price history, and listing search. Also an MCP server for AI agents. OAuth 2.1, free tier.
+- [ZillAPI](https://zillapi.com) - Zillow property data API: Zestimates (when Zillow has one), rent estimates, tax records, price history, and listing search. Also an MCP server for AI agents. Uses publicly available Zillow data retrieved by automated tools. Not affiliated with Zillow Group.
 - [Rets Rabbit](http://www.retsrabbit.com) - Import real estate listings and photos from RETS or ListHub.
 - [ATTOM Data Solutions API](https://www.attomdata.com/solutions/delivery/property-data-api/) - Offers comprehensive property data, including ownership, mortgage, and neighborhood information.
 - [HouseCanary Core API](https://www.housecanary.com/pricing) - Access to the core API, CanaryAI, and AVM reports for advanced property valuation modeling.
