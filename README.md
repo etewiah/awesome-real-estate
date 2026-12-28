@@ -385,6 +385,7 @@
 - [Van Permit Audit](https://www.vanpermitaudit.ca/) - AI compliance checker for Vancouver, Canada building permits — validates permit PDFs against City of Vancouver bylaws and returns a structured pass/fail report.
 - [Lamuko Rent Laws](https://rent.lamuko.com/security-deposit-laws/) - US security-deposit reference data covering state rules, with official-source links, field-level verification status, downloadable JSON, and a return-deadline calculator.
 - [ParcelPermit](https://parcelpermit.com/docs) - Free read-only lookup API and hosted MCP server for public US municipal building permits, contractor filing histories, and zoning summaries across 20 major US metros.
+- [PropertyLabs](https://propertylabs.org) - Public municipal building permit records for US and Canadian cities, searchable by address and city, with a free 2026 permit review for 34 cities (CSV) and a hosted MCP server.
 - [Can I Text This Client Now?](https://www.advai.cloud/texting-hours-checker) - Checks the federal and state hours an agent may send a marketing text in any US state, with the statute cited and open data on GitHub.
 - [HOA Sprout](https://hoasprout.com/hoa-compliance-checker) - Free zero-signup 2026 Florida HB 1021/1203 and Texas Property Code §207.006 HOA/condo website compliance checker with statutory folder checklists, 3-year TCO calculator, and printable Board Packet PDF.
 
