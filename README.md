@@ -181,6 +181,7 @@
 ### Investment & Transaction Management
 
 - [Dealpath](https://www.dealpath.com/) - Real estate investment-management platform for deal sourcing, underwriting, and collaboration.
+- [HelpRange](https://www.helprange.com/real-estate-data-room) - Virtual data room for property sales and due diligence, with an NDA before entry, access per buyer and folder, and page-level reading reports.
 - [Juniper Square](https://www.junipersquare.com/) - Partnership-management software for real estate general and limited partners.
 
 ### Educational Resources
