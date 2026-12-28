@@ -89,6 +89,7 @@
   - [Analytics Platforms](#analytics-platforms-5)
 - [South America](#south-america)
   - [Marketplaces](#marketplaces-5)
+  - [Analytics Platforms](#analytics-platforms-6)
   - [Mortgage & Financing](#mortgage--financing-2)
   - [Property Management Platforms](#property-management-platforms-3)
   - [Development & Construction](#development--construction-4)
@@ -705,7 +706,7 @@
 
 ## South America
 
-- Countries covered so far: Brazil, Mexico, Chile, Argentina, Colombia.
+- Countries covered so far: Brazil, Mexico, Chile, Argentina, Colombia, Uruguay.
 
 ### Marketplaces
 
@@ -715,6 +716,10 @@
 - [La Haus](https://www.lahaus.mx/) - Latin American real estate platform for buying homes with integrated financing and search tools.
 - [Mudafy](https://mudafy.com/) - Tech-enabled real estate brokerage operating end-to-end marketplaces in Mexico and Argentina.
 - [Tu Habi](https://www.tuhabi.mx/) - Mexican iBuyer platform that purchases, renovates, and resells homes directly from sellers.
+
+### Analytics Platforms
+
+- [ArgenFields](https://www.argenfields.com/en) - Technical reports on rural parcels in Argentina, Uruguay, Brazil, and the United States, combining official cadastral, soil, climate, and water data to assess farmland before buying or leasing.
 
 ### Mortgage & Financing
 
