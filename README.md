@@ -538,6 +538,7 @@
 - [Drooms](https://drooms.com) - European data-room provider for secure due-diligence document management in real estate transactions.
 - [VivaMap](https://vivamap.ch/) - Swiss neighborhood and commune quality-of-life scores derived from public environmental, transport, amenity, and tax data, with published methodology and CC BY-SA canton-level CSV aggregates.
 - [Balio](https://balio.ch/) - Swiss building and zoning law of 2,057 municipalities as structured rules cited to the official enactment, combined with cadastral, terrain, and 3D building data to compute the development potential, feasibility, and land value of a parcel.
+- [Lagefaktor](https://lagefaktor.de/) - Asking prices and rents per square metre, gross rental yield and price-to-rent factor for 10,757 German municipalities, free and without sign-up, with a published methodology, labelled estimates and CSV downloads of the rankings.
 
 ### Cost Estimation & Calculators
 
