@@ -263,6 +263,7 @@
 - [DC Hub](https://dchub.cloud) - Data-center site-selection information via REST and MCP, with public market summaries, infrastructure data, and modeled power-availability scores.
 - [Tapline](https://tapline.sh) - Zillow listings and Airbnb listings, prices and reviews as structured JSON over REST, plus a remote MCP server.
 - [Isotach](https://docs.isotach.ai) - Data about any US place from an address or coordinate: power and the grid, land, parcels and owners, flood and hazards, permits. Also an MCP server.
+- [Scrapia](https://scrapia.tech/zillow-api) - Zillow, Rightmove, Airbnb and Google Maps listing data as structured JSON through one API key: 41 Zillow listings per request, free tier of 100 requests per month, public OpenAPI definition and docs.
 
 ### Lead Page Builders
 
