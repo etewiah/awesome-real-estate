@@ -575,6 +575,7 @@
 - [Pluia](https://pluia.fr/ia) - REST API and remote MCP server returning the zone and key rules of the French local urbanism plan (PLU) for a parcel, each value cited with the page of the official regulation PDF.
 - [Casa x Truth](https://casaxtruth.eu/en/mcp) - Free API and MCP server with official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source.
 - [Baywick](https://www.baywick.co.uk/developers/mcp/) - Free read-only MCP server for England and Wales that compares recorded sales against a budget across postcode districts, shows how often homes resold below their previous price, and explains the evidence behind an estimate, with no key or signup.
+- [DeedArc REST API](https://deedarc.com/rest-api/) - REST API for UK bridging finance, with public endpoints for indicative quotes, DeedArc contact details, and exit-plan repayment scenarios.
 
 ### Compliance & Permit Tools
 
