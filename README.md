@@ -240,7 +240,7 @@
 ### AI & Virtual Assistants
 
 - [AnveVoice](https://anvevoice.app) - AI voice agent for real estate websites that qualifies leads, schedules property showings, answers listing questions, and talks to visitors in 50+ languages.
-- [Nosta](https://nosta.dev/real-estate) - AI workflow platform connecting Claude and ChatGPT via OAuth to repeatable real estate workflows, Inbox approval gates, and interactive buyer and seller portals.
+- [Nosta](https://nosta.dev/real-estate) - Real estate AI workflow platform connecting Claude and ChatGPT via OAuth to MIT-licensed strata/Form B and buyer-dossier starters, Lofty CRM sync, human approval gates, and live client portals.
 - [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - Open-source skill that drafts a plain-language owner update from a property management month-end export and stops when the stated totals do not tie out.
 
 ### Inspection & Reporting
