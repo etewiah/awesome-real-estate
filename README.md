@@ -121,6 +121,7 @@
 - [Investment Portfolio Optimization](https://github.com/MarionJelimo/real-estate-investment-portfolio-optimization-using-time-series) - A project for time series forecasting of property values.
 - [Real Estate Price Prediction Project](https://github.com/shanuhalli/Project-Real-Estate-Price-Prediction) - An end-to-end data science project for real estate price prediction.
 - [cre-cam-calculator](https://github.com/bkeiffer/cre-cam-calculator) - MIT-licensed browser calculator for commercial real estate CAM reconciliation: grosses up variable expenses to a target occupancy, applies each tenant's pro-rata share, controllable caps and base-year stops, and prints tenant true-up statements. Runs locally with no signup.
+- [Open House](https://github.com/bahadirgezer/open-house) - Matches duplicate property ads, checks compulsory costs and ranks homes against a buyer’s or renter’s preferences.
 
 ### Blogs
 
