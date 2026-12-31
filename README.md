@@ -76,6 +76,7 @@
   - [Interior Design & Renovation](#interior-design--renovation)
   - [Authoritative Research & Publications](#authoritative-research--publications-2)
   - [Construction & Building Technology](#construction--building-technology)
+  - [GitHub Projects](#github-projects-3)
 - [Oceania](#oceania)
   - [Marketplaces](#marketplaces-3)
   - [Analytics Platforms](#analytics-platforms-4)
@@ -89,6 +90,7 @@
   - [Analytics Platforms](#analytics-platforms-5)
 - [South America](#south-america)
   - [Marketplaces](#marketplaces-5)
+  - [Analytics Platforms](#analytics-platforms-6)
   - [Mortgage & Financing](#mortgage--financing-2)
   - [Property Management Platforms](#property-management-platforms-3)
   - [Development & Construction](#development--construction-4)
@@ -118,6 +120,7 @@
 - [Individual-Rental-Portfolio-Analytics](https://github.com/YSayaovong/Individual-Rental-Portfolio-Analytics) - A Power BI and PostgreSQL dashboard for long-term rental property financial analysis.
 - [Investment Portfolio Optimization](https://github.com/MarionJelimo/real-estate-investment-portfolio-optimization-using-time-series) - A project for time series forecasting of property values.
 - [Real Estate Price Prediction Project](https://github.com/shanuhalli/Project-Real-Estate-Price-Prediction) - An end-to-end data science project for real estate price prediction.
+- [cre-cam-calculator](https://github.com/bkeiffer/cre-cam-calculator) - MIT-licensed browser calculator for commercial real estate CAM reconciliation: grosses up variable expenses to a target occupancy, applies each tenant's pro-rata share, controllable caps and base-year stops, and prints tenant true-up statements. Runs locally with no signup.
 
 ### Blogs
 
@@ -152,6 +155,7 @@
 - [Cherre](https://cherre.com/) - Real estate data platform that unifies property and market information for faster investment decisions.
 - [REalyse](https://www.realyse.com/) - Property-data and analytics platform for market intelligence and valuation workflows.
 - [AY Area Prices](https://prices.ayskilllab.com/) - Free median sale prices, quartiles and year-on-year change for 210 areas in England and Wales, France and Singapore, built from the official sale registers (HM Land Registry Price Paid, DVF, HDB resale flats), with paid area reports.
+- [RentRollToCSV](https://rentrolltocsv.com/) - Rent roll PDF, scan, and spreadsheet converter with printed-total tie-out checks for commercial real estate underwriting. Parses Yardi, AppFolio, RealPage, MRI, Entrata, and UK/EU tenancy schedules into 7-tab Excel workbooks and standard CSV; spreadsheets run locally in the browser and new accounts include 5 free PDF pages.
 
 ### CRMs
 
@@ -182,6 +186,7 @@
 
 - [Dealpath](https://www.dealpath.com/) - Real estate investment-management platform for deal sourcing, underwriting, and collaboration.
 - [Juniper Square](https://www.junipersquare.com/) - Partnership-management software for real estate general and limited partners.
+- [HelpRange](https://www.helprange.com/real-estate-data-room) - Virtual data room for property sales and due diligence, with an NDA before entry, access per buyer and folder, and page-level reading reports.
 
 ### Educational Resources
 
@@ -215,6 +220,7 @@
 - [Trimble](https://www.trimble.com/) - Positioning, modeling, and data-analytics technology used across construction, surveying, and land development.
 - [Leica Geosystems](https://leica-geosystems.com/) - Surveying and geospatial measurement technology used for construction, mapping, and land development.
 - [Airworks.AI](https://airworks.io/) - Converts aerial and drone imagery into survey-grade planimetric and topographic basemaps.
+- [imowiki](https://imowiki.com/en/) - Free maps of official rents by neighbourhood for 178 cities in 17 countries, with sources named on each page.
 
 ### Authoritative Research & Publications
 
@@ -319,6 +325,7 @@
 
 - [Lender Questionnaire](https://lenderquestionnaire.com) - Free directory of 14,181 registered community associations in Hawaii, Nevada, Texas, and Virginia, naming the management company of record who answers a lender questionnaire or estoppel request, for the 9,824 whose register gives one. Built from each state's own public register, with the source and the date it was read on every page, and downloadable as CSV. No signup.
 - [Real Estate License Lookup by State](https://realtorsmatch.com/real-estate-license-lookup) - Free index of the official real estate license search for all 50 U.S. states and DC, naming the regulator and the first search step for each, with a review date per row in a CSV download.
+- [StateChecked](https://statechecked.com/) - Free lookup of elevator contractor licenses from 13 U.S. state registries, with the source and the date each listing was checked.
 
 ### Analytics Platforms
 
@@ -355,6 +362,8 @@
 - [Groundwork Florida land prices](https://groundworkmap.com/data/florida-land-prices) - Median vacant-land sale prices per acre and per lot for Florida's 67 counties and 367 cities, from recorded deed sales, with each row's sale count and months covered (no median under 5 sales); CSV/JSON, CC BY 4.0.
 - [Landlord Bench Software Cost Study](https://landlordbench.com/data/landlord-software-cost) - Monthly study of what property management software costs a US landlord with 25 units, priced from 57 vendors' own pricing pages with the fees tenants pay counted. Dated rows, CSV under CC BY 4.0.
 - [US Sheriff Sale Statistics](https://github.com/blureshot/us-sheriff-sale-statistics) - County-level snapshot of 21,531 open sheriff sale (judicial foreclosure auction) listings in 37 US counties: listing counts, median upset prices, postponement rates and estimated equity. Aggregates from public county records, no personal data. CSV, CC BY 4.0.
+- [Modern CFO Cost Segregation Allocation Benchmarks (v2026.1.0)](https://freecostseg.com/resources/cost-segregation-benchmarks/) - CC BY 4.0 dataset of 45 commercial and residential property-type MACRS 5-year, 15-year, and 27.5/39-year depreciation allocation bands across 7 real estate asset classes, maintained by Matthew Gigantelli (ASCSP M009-25), with downloadable CSV/JSON, Streamable HTTP MCP server, and Zenodo DOI 10.5281/zenodo.23839364.
+- [The Trade Economy Index & US Commercial Building Stock Dataset](https://tradesindex.org/data/) - CC BY 4.0 aggregate dataset covering 9,084,887 deduplicated US commercial and industrial properties across 51 states and DC by construction era and property use, annual trade maintenance expenditure per commercial building across 11 property segments, and 19 contractor operating benchmarks, with downloadable CSV/JSON, documented methodology, and Zenodo DOI 10.5281/zenodo.19448302.
 
 ### Cost Estimation & Calculators
 
@@ -362,10 +371,11 @@
 - [RentVsBuyMath](https://rentvsbuymath.com) - Free U.S. rent-vs-buy calculator that models opportunity cost on both sides under 2026 tax rules, plus a monthly tipping-rent table for the 97 largest metros; MIT-licensed engine with an automated test suite.
 - [RSMeans](https://www.rsmeans.com/) - Industry-standard construction cost data and estimation tools (U.S. and Canada).
 - [RentScope](https://lowlune.github.io/rentscope/) - Free browser calculators for rental-property cash flow, cap rate, DSCR, IRR, and US-specific 1031 exchange and depreciation scenarios, with an open-source MIT calculation engine and test suites.
+- [Landlord Rent & Deposit Calculators](https://calc.lxp4.dpdns.org/) - Free calculators for small U.S. landlords: prorated rent on actual-day, 30-day and 365-day bases, late fees with grace periods, and security deposit return deadlines for all 50 states and D.C. with statute links; open-source MIT engine, automated tests and a cited JSON dataset at [github.com/evanchen95/landlord-rent-deposit-calculators](https://github.com/evanchen95/landlord-rent-deposit-calculators).
 
 ### APIs
 
-- [Zillapi](https://zillapi.com) - Real-time Zillow property data API: Zestimates, rent estimates, tax records, price history, and listing search. Also an MCP server for AI agents. OAuth 2.1, free tier.
+- [ZillAPI](https://zillapi.com) - Zillow property data API: Zestimates (when Zillow has one), rent estimates, tax records, price history, and listing search. Also an MCP server for AI agents. Uses publicly available Zillow data retrieved by automated tools. Not affiliated with Zillow Group.
 - [Rets Rabbit](http://www.retsrabbit.com) - Import real estate listings and photos from RETS or ListHub.
 - [ATTOM Data Solutions API](https://www.attomdata.com/solutions/delivery/property-data-api/) - Offers comprehensive property data, including ownership, mortgage, and neighborhood information.
 - [HouseCanary Core API](https://www.housecanary.com/pricing) - Access to the core API, CanaryAI, and AVM reports for advanced property valuation modeling.
@@ -387,6 +397,8 @@
 - [ParcelPermit](https://parcelpermit.com/docs) - Free read-only lookup API and hosted MCP server for public US municipal building permits, contractor filing histories, and zoning summaries across 20 major US metros.
 - [Can I Text This Client Now?](https://www.advai.cloud/texting-hours-checker) - Checks the federal and state hours an agent may send a marketing text in any US state, with the statute cited and open data on GitHub.
 - [HOA Sprout](https://hoasprout.com/hoa-compliance-checker) - Free zero-signup 2026 Florida HB 1021/1203 and Texas Property Code §207.006 HOA/condo website compliance checker with statutory folder checklists, 3-year TCO calculator, and printable Board Packet PDF.
+- [US State Notice Laws](https://github.com/mailmanapi/state-notice-laws) - Open tables (CSV and JSON, CC BY 4.0) of rent increase notice, security deposit return and repair duty laws for the 50 states and DC, each filled row with the statute's own words and a link to it; the [rent increase table](https://mailmanapi.com/rent-increase-notices#states) is also a web page.
+- [PropertyLabs](https://propertylabs.org) - Public municipal building permit records for US and Canadian cities, searchable by address and city, with a free 2026 permit review for 34 cities (CSV) and a hosted MCP server.
 
 ### Insurance
 
@@ -473,6 +485,7 @@
 - [Curbio](http://www.curbio.com) - Turnkey home-improvement service that gets listings market-ready, paid back at closing.
 - [Constellation Homebuilder Systems](https://www.constellationhb.com/) - Software suite for homebuilders covering sales, construction, and financial management.
 - [Giatec](https://www.giatecscientific.com/) - Wireless concrete sensors and software for real-time monitoring of concrete strength and curing on job sites.
+- [Constructable](https://constructable.ai/) - Construction-management software for commercial general contractors covering bids, drawings, RFIs, submittals, budgets, and subcontractor invoices, with a hosted MCP server.
 
 ### Property Management Platforms
 
@@ -503,6 +516,7 @@
 - [BailleurVerif](https://github.com/Creariax5/bailleurverif) - Open dataset of non-compliant French rental listings (7 cities, ~210 listings/wave, 11 git-timestamped temporal waves, 57.6% cross-wave persistence, daily crawl). MIT-licensed Python pipeline + Etalab v2.0 dataset on data.gouv.fr for housing market research and regulatory compliance analytics.
 - [Poland Housing Prices](https://github.com/yngzty4229-art/poland-housing-prices) - CC BY 4.0 city-level CSV data on Polish apartment transaction prices from the RCN register and developer asking prices, with methodology and dated snapshots.
 - [European Real Estate AI Benchmark](https://github.com/veltastech/european-real-estate-ai-benchmark) - CC BY 4.0 open JSON/CSV dataset tracking EU, EEA and UK availability, EUR vs USD pricing, 1-property costs (8 staged photos plus 1 video) and 2026 EU AI Act / portal disclosure rules across 9 major virtual staging and real estate video tools, with automated monthly link checks and a Hugging Face mirror.
+- [OpenLMNP](https://github.com/manganate006/openlmnp) - AGPL-3.0 accounting application for French furnished rental landlords under the LMNP tax status, with depreciation by component, the 2031 and 2033 tax return, Airbnb and Booking statement imports, FEC export, micro-BIC versus real regime comparison, Docker self-hosting and a built-in MCP server.
 
 ### Events
 
@@ -538,6 +552,8 @@
 - [Drooms](https://drooms.com) - European data-room provider for secure due-diligence document management in real estate transactions.
 - [VivaMap](https://vivamap.ch/) - Swiss neighborhood and commune quality-of-life scores derived from public environmental, transport, amenity, and tax data, with published methodology and CC BY-SA canton-level CSV aggregates.
 - [Balio](https://balio.ch/) - Swiss building and zoning law of 2,057 municipalities as structured rules cited to the official enactment, combined with cadastral, terrain, and 3D building data to compute the development potential, feasibility, and land value of a parcel.
+- [LageCheck](https://lage-check.de/) - German address-level location reports covering noise, flood zones, heritage protection, zoning plans, crime, and price levels, with the source named for each finding and a full sample report free to read (in German).
+- [Lagefaktor](https://lagefaktor.de/) - Asking prices and rents per square metre, gross rental yield and price-to-rent factor for 10,757 German municipalities, free and without sign-up, with a published methodology, labelled estimates and CSV downloads of the rankings.
 
 ### Cost Estimation & Calculators
 
@@ -557,6 +573,8 @@
 - [Poland Property Transaction API](https://apify.com/kris_fili/poland-real-estate-transaction-prices) - Hosted API for Polish property transaction prices from the RCN register, with address-based lookup and public input/output documentation.
 - [GetMovely](https://getmovely.co.uk/mcp) - Free read-only MCP server for every home in England and Wales: HM Land Registry sold prices, tenure, energy certificate facts, price per square metre by district and downloadable district research tables, with no key or signup.
 - [Pluia](https://pluia.fr/ia) - REST API and remote MCP server returning the zone and key rules of the French local urbanism plan (PLU) for a parcel, each value cited with the page of the official regulation PDF.
+- [Casa x Truth](https://casaxtruth.eu/en/mcp) - Free API and MCP server with official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source.
+- [Baywick](https://www.baywick.co.uk/developers/mcp/) - Free read-only MCP server for England and Wales that compares recorded sales against a budget across postcode districts, shows how often homes resold below their previous price, and explains the evidence behind an estimate, with no key or signup.
 
 ### Compliance & Permit Tools
 
@@ -634,6 +652,7 @@
 - [Dubai Net Rental Yields](https://github.com/taza-ae/dubai-net-rental-yields) - CC BY 4.0 tables of gross and net rental yield for Dubai apartments by area and for the city, net of the owners' association service charge, computed from Dubai Land Department sales, Ejari rent contracts and the service-charge register, with method and data dictionary.
 - [Ho Chi Minh City Rent Index](https://eno.vn/hcmc-rent-index) - CC BY 4.0 median, 25th and 75th percentile monthly asking rents in Vietnamese đồng for apartments (studios, 1, 2 and 3+ bedrooms), houses and rooms in each Ho Chi Minh City district, computed daily by eno.vn from its live rental listings. Cells with fewer than 10 listings are not published. Downloadable CSV, with weekly snapshots on Hugging Face; asking prices, not signed leases.
 - [BaanMe Open Data](https://baanme.com/en/data/open) - CC BY 4.0 CSV/GeoJSON aggregates of Thai condo asking prices by province and rents by BTS/MRT station, with source, date and methodology.
+- [HDB Same-Block Resale Prices](https://github.com/xk1234/hdb-same-block-prices) - CC BY 4.0 CSV of 4-room HDB resale price changes in 2,437 Singapore blocks, comparing each block's median price per square metre in the second half of 2026 with the same block in 2025, with the underlying sales, build script and tests.
 
 ### Construction & Building Technology
 
@@ -642,6 +661,10 @@
 - [Constru](http://www.constru.ai) - AI and computer-vision platform for inspecting and analyzing construction-site progress and quality.
 - [Airobotics](http://www.airoboticsdrones.com) - Autonomous industrial drone platform for automated aerial data collection on construction and industrial sites.
 - [Vayyar](https://vayyar.com/) - 4D radar imaging sensors used in smart-home and building-automation applications.
+
+### GitHub Projects
+
+- [Japan Condo Skill](https://github.com/capmasa/japan-condo-skill) - Open-source agent skill and dependency-free Python calculator that finds what a used-condo listing in Japan leaves out, compares its repair reserve with the land ministry's guideline ranges, and drafts the questions to send to the estate agent in Japanese.
 
 ## Oceania
 
@@ -705,7 +728,7 @@
 
 ## South America
 
-- Countries covered so far: Brazil, Mexico, Chile, Argentina, Colombia.
+- Countries covered so far: Brazil, Mexico, Chile, Argentina, Colombia, Uruguay.
 
 ### Marketplaces
 
@@ -715,6 +738,10 @@
 - [La Haus](https://www.lahaus.mx/) - Latin American real estate platform for buying homes with integrated financing and search tools.
 - [Mudafy](https://mudafy.com/) - Tech-enabled real estate brokerage operating end-to-end marketplaces in Mexico and Argentina.
 - [Tu Habi](https://www.tuhabi.mx/) - Mexican iBuyer platform that purchases, renovates, and resells homes directly from sellers.
+
+### Analytics Platforms
+
+- [ArgenFields](https://www.argenfields.com/en) - Technical reports on rural parcels in Argentina, Uruguay, Brazil, and the United States, combining official cadastral, soil, climate, and water data to assess farmland before buying or leasing.
 
 ### Mortgage & Financing
 
