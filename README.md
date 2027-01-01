@@ -121,6 +121,7 @@
 - [Investment Portfolio Optimization](https://github.com/MarionJelimo/real-estate-investment-portfolio-optimization-using-time-series) - A project for time series forecasting of property values.
 - [Real Estate Price Prediction Project](https://github.com/shanuhalli/Project-Real-Estate-Price-Prediction) - An end-to-end data science project for real estate price prediction.
 - [cre-cam-calculator](https://github.com/bkeiffer/cre-cam-calculator) - MIT-licensed browser calculator for commercial real estate CAM reconciliation: grosses up variable expenses to a target occupancy, applies each tenant's pro-rata share, controllable caps and base-year stops, and prints tenant true-up statements. Runs locally with no signup.
+- [Open House](https://github.com/bahadirgezer/open-house) - Matches duplicate property ads, checks compulsory costs and ranks homes against a buyer’s or renter’s preferences.
 
 ### Blogs
 
@@ -247,6 +248,7 @@
 
 - [AnveVoice](https://anvevoice.app) - AI voice agent for real estate websites that qualifies leads, schedules property showings, answers listing questions, and talks to visitors in 50+ languages.
 - [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - Open-source skill that drafts a plain-language owner update from a property management month-end export and stops when the stated totals do not tie out.
+- [Nosta](https://nosta.dev/real-estate) - Real estate AI workflow platform connecting Claude and ChatGPT via OAuth to MIT-licensed strata/Form B and buyer-dossier starters, Lofty CRM sync, human approval gates, and live client portals.
 
 ### Inspection & Reporting
 
@@ -263,6 +265,7 @@
 - [DC Hub](https://dchub.cloud) - Data-center site-selection information via REST and MCP, with public market summaries, infrastructure data, and modeled power-availability scores.
 - [Tapline](https://tapline.sh) - Zillow listings and Airbnb listings, prices and reviews as structured JSON over REST, plus a remote MCP server.
 - [Isotach](https://docs.isotach.ai) - Data about any US place from an address or coordinate: power and the grid, land, parcels and owners, flood and hazards, permits. Also an MCP server.
+- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/real-estate) - Search property listings for sale or rent in Canada and the Netherlands through one API or MCP server.
 
 ### Lead Page Builders
 
@@ -387,6 +390,7 @@
 - [Fonciq](https://fonciq.ca) - Québec Land Registry (Registre foncier) data for real-estate professionals via API or remote MCP. Independent, not government-affiliated.
 - [TerraScoutX API](https://terrascoutx.com/developers/) - Free US property records by address from county appraisal and assessor data: parcel, owner, value history, tax, FEMA flood zone and nearby schools.
 - [BatchData](https://batchdata.io/) - U.S. property data API for property search and details, owner skip tracing, and phone and address verification, with open-source integrations and a hosted MCP server for AI agents.
+- [DataPorium API](https://dataporium.tech/api-docs) - US homes for sale, for rent, pending and sold, with true days on market that count earlier listings of the same home, plus property tax, mortgage denial rates, flood insurance claims and building permits for the area around them. REST and MCP, paid key.
 - [HousingFeed](https://housingfeed.com/rental-listings-api) - US rental listings collected from property managers' own websites and verified weekly, with photos and a source link on each record, licensed for display in your own product.
 
 ### Compliance & Permit Tools
@@ -517,6 +521,7 @@
 - [Poland Housing Prices](https://github.com/yngzty4229-art/poland-housing-prices) - CC BY 4.0 city-level CSV data on Polish apartment transaction prices from the RCN register and developer asking prices, with methodology and dated snapshots.
 - [European Real Estate AI Benchmark](https://github.com/veltastech/european-real-estate-ai-benchmark) - CC BY 4.0 open JSON/CSV dataset tracking EU, EEA and UK availability, EUR vs USD pricing, 1-property costs (8 staged photos plus 1 video) and 2026 EU AI Act / portal disclosure rules across 9 major virtual staging and real estate video tools, with automated monthly link checks and a Hugging Face mirror.
 - [OpenLMNP](https://github.com/manganate006/openlmnp) - AGPL-3.0 accounting application for French furnished rental landlords under the LMNP tax status, with depreciation by component, the 2031 and 2033 tax return, Airbnb and Booking statement imports, FEC export, micro-BIC versus real regime comparison, Docker self-hosting and a built-in MCP server.
+- [CatCasa · Italian holiday rental capacity](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/en/) - Shows how holiday dwellings’ share of accommodation establishments compares with their share of bed places across Italian municipalities in Istat’s 2025 capacity survey, with downloadable CSV and reproduction notes.
 
 ### Events
 
@@ -575,6 +580,7 @@
 - [Pluia](https://pluia.fr/ia) - REST API and remote MCP server returning the zone and key rules of the French local urbanism plan (PLU) for a parcel, each value cited with the page of the official regulation PDF.
 - [Casa x Truth](https://casaxtruth.eu/en/mcp) - Free API and MCP server with official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source.
 - [Baywick](https://www.baywick.co.uk/developers/mcp/) - Free read-only MCP server for England and Wales that compares recorded sales against a budget across postcode districts, shows how often homes resold below their previous price, and explains the evidence behind an estimate, with no key or signup.
+- [DeedArc REST API](https://deedarc.com/rest-api/) - REST API for UK bridging finance, with public endpoints for indicative quotes, DeedArc contact details, and exit-plan repayment scenarios.
 
 ### Compliance & Permit Tools
 
@@ -653,6 +659,7 @@
 - [Ho Chi Minh City Rent Index](https://eno.vn/hcmc-rent-index) - CC BY 4.0 median, 25th and 75th percentile monthly asking rents in Vietnamese đồng for apartments (studios, 1, 2 and 3+ bedrooms), houses and rooms in each Ho Chi Minh City district, computed daily by eno.vn from its live rental listings. Cells with fewer than 10 listings are not published. Downloadable CSV, with weekly snapshots on Hugging Face; asking prices, not signed leases.
 - [BaanMe Open Data](https://baanme.com/en/data/open) - CC BY 4.0 CSV/GeoJSON aggregates of Thai condo asking prices by province and rents by BTS/MRT station, with source, date and methodology.
 - [HDB Same-Block Resale Prices](https://github.com/xk1234/hdb-same-block-prices) - CC BY 4.0 CSV of 4-room HDB resale price changes in 2,437 Singapore blocks, comparing each block's median price per square metre in the second half of 2026 with the same block in 2025, with the underlying sales, build script and tests.
+- [Find Japan Homes - Matsumoto property-price aggregates](https://findjapanhomes.com/market/matsumoto-property-prices) - Free 2025 Matsumoto residential property-price aggregates calculated from official MLIT CSV data, with separate transaction-survey and completed-sale cohorts, downloadable CSV/JSON, methodology and coverage limits; historical prices rather than asking prices or active inventory.
 
 ### Construction & Building Technology
 
