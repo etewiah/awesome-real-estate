@@ -117,7 +117,6 @@
 - [FactLot](https://github.com/factlot/factlot) - Open-source MCP server and SDKs giving AI agents deterministic commercial real estate calculators (NER, CAM, ASC 842, debt sizing, IRR) with audit trails, plus cited US parcel and owner facts.
 - [proof-engine](https://github.com/MarianMortgage/proof-engine) - Open-source Monte Carlo model for pricing down-only (rate-only-goes-down) mortgage designs against a standard fixed-rate loan.
 - [hostel-calculators](https://github.com/houstel-pk/hostel-calculators) - Dependency-free JavaScript module and browser tools for shared housing: prorated rent, fair electricity bill splits by days or sub-meter units, deposit refunds and occupancy, with a PHP/Laravel port.
-- [Individual-Rental-Portfolio-Analytics](https://github.com/YSayaovong/Individual-Rental-Portfolio-Analytics) - A Power BI and PostgreSQL dashboard for long-term rental property financial analysis.
 - [Investment Portfolio Optimization](https://github.com/MarionJelimo/real-estate-investment-portfolio-optimization-using-time-series) - A project for time series forecasting of property values.
 - [Real Estate Price Prediction Project](https://github.com/shanuhalli/Project-Real-Estate-Price-Prediction) - An end-to-end data science project for real estate price prediction.
 - [cre-cam-calculator](https://github.com/bkeiffer/cre-cam-calculator) - MIT-licensed browser calculator for commercial real estate CAM reconciliation: grosses up variable expenses to a target occupancy, applies each tenant's pro-rata share, controllable caps and base-year stops, and prints tenant true-up statements. Runs locally with no signup.
@@ -260,7 +259,6 @@
 - [Gridics Zoning Data API](https://gridics.com/zoning-data-api/) - Provides parcel-level zoning, development capacity, and setback data.
 - [Zoneomics API](https://www.zoneomics.com/pricing/zoning-data-apis) - Offers scalable and flexible API options for integrating zoning data.
 - [Staying API](https://stayingapi.com) - Real-time Airbnb and short-term rental listing data: photos, reviews, host, pricing, and 12-month availability by listing ID, URL, or address, or search by location, dates, and price. REST + MCP, free tier.
-- [Superhighway](https://superhighway.walls.sh) - Web search, news, scrape, and research API for AI agents. Useful for building real estate research agents that pull listings, scrape property pages, and gather neighborhood context. See the [real estate research agent guide](https://superhighway.walls.sh/guides/real-estate-agent).
 - [Yatmo](https://yatmo.com/real-estate-poi-api) - Neighbourhood data API for property listings in 25 countries: nearest schools, shops and public transport with real travel times by every mode, an indexable neighbourhood text, scores and isochrones, plus an embeddable map widget and an MCP server.
 - [DC Hub](https://dchub.cloud) - Data-center site-selection information via REST and MCP, with public market summaries, infrastructure data, and modeled power-availability scores.
 - [Tapline](https://tapline.sh) - Zillow listings and Airbnb listings, prices and reviews as structured JSON over REST, plus a remote MCP server.
@@ -343,7 +341,6 @@
 - [Lightbox](https://www.lightboxre.com/) - Real estate data and workflow platform covering U.S. property records, zoning, and risk information for brokers, lenders, and investors.
 - [Bowery](https://www.boweryvaluation.com/) - Technology-driven commercial appraisal platform that speeds up valuations with data and workflow automation.
 - [mpac](https://www.mpac.ca/) - Ontario's official property-assessment authority, providing municipal property valuations and assessment data.
-- [Data Center Fact Check](https://datacenterfactcheck.org/) - Public tracker of 1,320+ U.S. data center development projects, each fact cited to its original record (county filings, utility dockets, permits), with county property tax history and a tax-break-per-job calculator.
 - [Domesday](https://getdomesday.com/) - Address-level US property risk reports combining flood, wildfire, contamination, permit, tax-roll and insurance data from 120+ government sources, with every finding linked to its source. First report free.
 
 ### Educational Resources
@@ -395,9 +392,7 @@
 
 ### Compliance & Permit Tools
 
-- [AddressIntel](https://addressintel.co/permits) - Free building-permit tracker with address-level search for SF Peninsula and South Bay cities, updated daily from municipal sources.
 - [Van Permit Audit](https://www.vanpermitaudit.ca/) - AI compliance checker for Vancouver, Canada building permits — validates permit PDFs against City of Vancouver bylaws and returns a structured pass/fail report.
-- [Lamuko Rent Laws](https://rent.lamuko.com/security-deposit-laws/) - US security-deposit reference data covering state rules, with official-source links, field-level verification status, downloadable JSON, and a return-deadline calculator.
 - [ParcelPermit](https://parcelpermit.com/docs) - Free read-only lookup API and hosted MCP server for public US municipal building permits, contractor filing histories, and zoning summaries across 20 major US metros.
 - [Can I Text This Client Now?](https://www.advai.cloud/texting-hours-checker) - Checks the federal and state hours an agent may send a marketing text in any US state, with the statute cited and open data on GitHub.
 - [HOA Sprout](https://hoasprout.com/hoa-compliance-checker) - Free zero-signup 2026 Florida HB 1021/1203 and Texas Property Code §207.006 HOA/condo website compliance checker with statutory folder checklists, 3-year TCO calculator, and printable Board Packet PDF.
