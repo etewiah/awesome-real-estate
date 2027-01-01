@@ -6,11 +6,11 @@ on:
 
 permissions:
   issues: write
-  pull-requests: read
+  pull-requests: write
 
 jobs:
   label-disclosed-affiliation:
-    if: contains(github.event.pull_request.body, '- [x] I am affiliated with this listing') || contains(github.event.pull_request.body, '- [X] I am affiliated with this listing')
+    if: contains(github.event.pull_request.body || '', '- [x] I am affiliated with this listing')
     runs-on: ubuntu-latest
     steps:
       - name: Add self-promotion label
